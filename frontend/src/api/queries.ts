@@ -26,8 +26,9 @@ import type {
 
 export const queryClient = new QueryClient({
   defaultOptions: {
-    // The server says when something changes, so nothing is ever fetched on a timer.
-    queries: { staleTime: Infinity, retry: 1, refetchOnWindowFocus: false },
+    // The server says when something changes, so nothing is fetched on a timer. Coming back to a tab checks once
+    // more, which costs nothing when nothing has changed.
+    queries: { staleTime: Infinity, retry: 1, refetchOnWindowFocus: 'always' },
   },
 })
 

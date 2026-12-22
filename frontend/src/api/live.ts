@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { setServerTime } from '@/lib/clock'
+import { openStream } from '@/lib/stream'
 import { refresh } from './queries'
 
 /**
@@ -19,7 +20,7 @@ export function useLiveUpdates() {
   useEffect(() => {
     const channel = new BroadcastChannel(NAME)
     const leaving = new AbortController()
-    let source: EventSource | undefined
+    let close: (() => void) | undefined
     let state: News = { type: 'state', connected: false, skew: 0 }
 
     const hear = (news: News) => {
@@ -30,7 +31,7 @@ export function useLiveUpdates() {
         if (news.connected) void refresh()
       }
       // A tab that has just opened asks how things stand.
-      if (news.type === 'hello' && source) channel.postMessage(state)
+      if (news.type === 'hello' && close) channel.postMessage(state)
     }
     const tell = (news: News) => {
       if (news.type === 'state') state = news
@@ -39,12 +40,14 @@ export function useLiveUpdates() {
     }
 
     const listen = () => {
-      source = new EventSource('/api/live')
-      source.addEventListener('ready', (event: MessageEvent<string>) =>
-        tell({ type: 'state', connected: true, skew: Number(event.data) - Date.now() }),
+      close = openStream(
+        '/api/live',
+        {
+          ready: (serverTime) => tell({ type: 'state', connected: true, skew: Number(serverTime) - Date.now() }),
+          changed: () => tell({ type: 'changed' }),
+        },
+        () => tell({ type: 'state', connected: false, skew: 0 }),
       )
-      source.addEventListener('changed', () => tell({ type: 'changed' }))
-      source.addEventListener('error', () => tell({ type: 'state', connected: false, skew: 0 }))
     }
 
     channel.addEventListener('message', (event: MessageEvent<News>) => hear(event.data))
@@ -59,7 +62,7 @@ export function useLiveUpdates() {
 
     return () => {
       leaving.abort()
-      source?.close()
+      close?.()
       channel.close()
     }
   }, [])
