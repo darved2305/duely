@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router'
 import { useBankFor, useChangeContact, useInvoice } from '@/api/queries'
-import type { InvoiceDetail, PromisePart, Statement } from '@/api/types'
+import type { InvoiceDetail, Moment, PromisePart, Statement } from '@/api/types'
 import { Track } from '@/components/charts/Track'
 import { StatusPill } from '@/components/StatusPill'
 import { Avatar } from '@/components/ui/Avatar'
@@ -33,6 +33,7 @@ export function CaseView({ number }: { number: string }) {
 
   const last = invoice.conversation.at(-1)
   const earlier = invoice.conversation.slice(0, -1)
+  const understood = invoice.conversation.findLast((reply) => reply.statement)?.statement ?? null
 
   return (
     <article className="mx-auto flex max-w-3xl flex-col gap-7 p-6 pb-12">
@@ -40,15 +41,16 @@ export function CaseView({ number }: { number: string }) {
       <div className="flex flex-col gap-4">
         <div>
           <p className="text-lg text-pretty">{invoice.reason}.</p>
-          <Facts invoice={invoice} statement={last?.statement ?? null} />
+          <Facts invoice={invoice} statement={understood} />
         </div>
         <InTheBank invoice={invoice} />
-        <ActionPanel key={invoice.number} invoice={invoice} statement={last?.statement} secondary={inTheBank && invoice.balance > 0} />
+        <ActionPanel key={invoice.number} invoice={invoice} statement={understood} secondary={inTheBank && invoice.balance > 0} />
       </div>
       {last ? (
         <Section title="What the customer said">
           <div className="flex flex-col gap-3">
             <ReplyCard reply={last} statement={last.statement} />
+            {last.status === 'waiting' ? <Reading until={last.read_again_at} /> : null}
             {last.statement ? (
               <Link to={`/replies/${last.id}`} className="self-start text-sm text-ink-2 underline underline-offset-3 hover:text-ink">
                 {last.corrected ? 'Corrected by you' : 'Correct this'}
@@ -108,6 +110,17 @@ export function CaseView({ number }: { number: string }) {
         </Section>
       ) : null}
     </article>
+  )
+}
+
+/** Shown from the moment the email arrives until the agent has read it. */
+function Reading({ until }: { until: Moment | null }) {
+  const minutes = until ? Math.ceil((new Date(until).getTime() - Date.now()) / 60_000) : 0
+  return (
+    <p role="status" className="flex items-center gap-2 text-sm text-ink-2">
+      <span aria-hidden className="size-2 animate-pulse rounded-full bg-blue" />
+      {minutes > 0 ? `Received. The agent will read it in about ${plural(minutes, 'minute')}` : 'The agent is reading this'}
+    </p>
   )
 }
 

@@ -7,7 +7,7 @@ from sqlalchemy.dialects.postgresql import insert
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from followup.db.clock import business_now
-from followup.db.events import add_event
+from followup.db.events import CHANGED, add_event, notify
 from followup.db.invoices import save_decision, to_domain
 from followup.db.queue import add_job
 from followup.db.tables import CustomerRow, EmailRow, InvoiceRow, MailboxCursorRow, ReplyRow
@@ -53,6 +53,8 @@ def queue_reading(session: AsyncSession, reply: ReplyRow) -> None:
     """One lane for each customer: "the other one" only makes sense after the first reply has been read."""
     reply.status = "waiting"
     add_job(session, "read_reply", {"reply_id": str(reply.id)}, lane=f"customer:{reply.customer_id}")
+    # The page shows the email at once, before anything has read it.
+    notify(session, CHANGED)
 
 
 async def cursor(context: Context, mailbox: str) -> MailboxCursorRow | None:

@@ -16,7 +16,7 @@ from followup.db.reading_store import PostgresQuota
 from followup.db.tables import AttemptRow, EmailRow, JobRow, ReplyRow, StatementRow
 from followup.domain.invoice import NotAllowed, PaymentReceived, ResumeChasing, Status
 from followup.mail.smtp import MailRejected, MailUnavailable
-from followup.services import people
+from followup.services import people, views
 from followup.services.chasing import fire_due_timers
 from followup.services.context import Context
 from followup.services.outbox import send_email
@@ -291,6 +291,31 @@ async def test_with_all_of_groq_down_the_reply_waits_and_then_goes_to_a_person( 
         await session.execute(update(ReplyRow).values(received_at=datetime.now(UTC) - timedelta(hours=1)))
     await read_reply(context, reader, job)
     assert (await world.invoice("INV-106")).status is Status.UNSURE
+
+
+async def test_an_email_shows_before_it_is_read_and_says_when_it_will_be(context, world, chase) -> None:  # type: ignore[no-untyped-def]
+    await people.start_chasing(context, ["INV-106"])
+    await chase(0)
+    [reminder] = await world.emails("INV-106")
+
+    async def look() -> tuple[str, dict[str, object]]:
+        async with context.sessions() as session:
+            page = await views.invoice_detail(session, "INV-106")
+            assert page
+            return await views.revision(session), page
+
+    before, _ = await look()
+    await world.get_mail(TEXTS["7"], answering=reminder.message_id)
+    arrived, page = await look()
+    [reply] = page["conversation"]  # type: ignore[misc]
+    assert arrived != before
+    assert (reply["status"], reply["statement"], reply["read_again_at"]) == ("waiting", None, None)
+
+    [job] = await claim(context.sessions, 1)
+    await queue.postpone(context.sessions, job, TryLater(600, "Every Groq model is busy"))
+    waiting, page = await look()
+    assert waiting != arrived
+    assert page["conversation"][0]["read_again_at"] > datetime.now(UTC) + timedelta(minutes=9)  # type: ignore[index]
 
 
 async def test_a_wrong_answer_from_every_model_changes_nothing_but_asks_a_person(  # type: ignore[no-untyped-def]

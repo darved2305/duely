@@ -14,7 +14,7 @@ from sqlalchemy import func, text, update
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from .engine import Sessions
-from .events import JOBS, notify
+from .events import CHANGED, JOBS, notify
 from .tables import JobRow
 
 LEASE = timedelta(seconds=90)
@@ -100,3 +100,4 @@ async def postpone(sessions: Sessions, job: Job, later: TryLater) -> None:
                 last_error=str(later)[:500],
             )
         )
+        notify(session, CHANGED)

@@ -145,7 +145,8 @@ export interface ActivityEvent {
 
 export interface InvoiceDetail extends TrackedInvoice {
   emails_sent: SentEmail[]
-  conversation: (ReplyAbout & { attempts: Attempt[] })[]
+  /** `read_again_at` is set while the models are too busy to read this one. */
+  conversation: (ReplyAbout & { attempts: Attempt[]; read_again_at: Moment | null })[]
   events: ActivityEvent[]
   other_invoices: Invoice[]
 }

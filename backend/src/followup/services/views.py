@@ -6,7 +6,7 @@ from datetime import UTC, datetime
 from typing import Any
 from uuid import UUID
 
-from sqlalchemy import case, desc, func, select, text
+from sqlalchemy import String, case, cast, desc, func, select, text
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from followup.db.clock import load_clock
@@ -39,7 +39,13 @@ async def revision(session: AsyncSession) -> str:
     """Changes whenever anything a page shows has changed. Used as the ETag."""
     event = await session.scalar(select(func.max(EventRow.id)))
     clock = await session.get(ClockRow, 1)
-    return f"{event or 0}-{clock.anchor_real.timestamp() if clock else 0}"
+    # An email that has arrived but has not been read yet has no event. It still has to show.
+    unread = select(func.count(), func.max(ReplyRow.received_at)).where(ReplyRow.status == "waiting")
+    count, newest = (await session.execute(unread)).one()
+    next_try = await session.scalar(
+        select(func.max(JobRow.run_at)).where(JobRow.kind == "read_reply", JobRow.status == "waiting")
+    )
+    return f"{event or 0}-{clock.anchor_real.timestamp() if clock else 0}-{count}-{newest}-{next_try}"
 
 
 async def overview(session: AsyncSession) -> Json:
@@ -212,6 +218,17 @@ def statement_view(row: StatementRow) -> Json:
     return {"kind": row.kind, "topic": row.topic, "summary": row.summary, "quote": row.quote, **row.details}
 
 
+async def _unread(session: AsyncSession, number: str) -> dict[UUID, datetime | None]:
+    """Replies nobody has read yet, and when the agent will try, if the models made it wait."""
+    waiting = (JobRow.kind == "read_reply") & (JobRow.status == "waiting") & (JobRow.run_at > func.now())
+    rows = await session.execute(
+        select(ReplyRow.id, JobRow.run_at)
+        .outerjoin(JobRow, waiting & (JobRow.payload["reply_id"].astext == cast(ReplyRow.id, String)))
+        .where(ReplyRow.invoice_no == number, ReplyRow.status == "waiting")
+    )
+    return {row.id: row.run_at for row in rows}
+
+
 async def invoice_detail(session: AsyncSession, number: str) -> Json | None:
     row = await session.get(InvoiceRow, number)
     if row is None:
@@ -219,7 +236,8 @@ async def invoice_detail(session: AsyncSession, number: str) -> Json | None:
     emails = await session.scalars(select(EmailRow).where(EmailRow.invoice_no == number).order_by(EmailRow.business_at))
     events = await session.scalars(select(EventRow).where(EventRow.invoice_no == number).order_by(EventRow.id))
     log = events.all()
-    reply_ids = list({event.reply_id for event in log if event.reply_id})
+    unread = await _unread(session, number)
+    reply_ids = list({event.reply_id for event in log if event.reply_id} | unread.keys())
     replies = await _replies(session, reply_ids)
     attempts: defaultdict[UUID, list[Json]] = defaultdict(list)
     for attempt in await session.scalars(
@@ -236,7 +254,11 @@ async def invoice_detail(session: AsyncSession, number: str) -> Json | None:
         **with_track,
         "emails_sent": [_email_view(email) for email in emails],
         "conversation": [
-            {**(_said_about(replies, reply_id, number) or {}), "attempts": attempts[reply_id]}
+            {
+                **(_said_about(replies, reply_id, number) or {}),
+                "attempts": attempts[reply_id],
+                "read_again_at": unread.get(reply_id),
+            }
             for reply_id in sorted(reply_ids)
         ],
         "events": [event_view(event, row.customer.name) for event in log],
