@@ -1,0 +1,44 @@
+customer,contact_name,contact_email,invoice_no,invoice_date,due_date,amount_inr
+Sharma Traders,Rakesh Sharma,sharma.traders@example.com,INV-101,2026-10-31,2026-11-30,75090
+Sharma Traders,Rakesh Sharma,sharma.traders@example.com,INV-102,2026-10-30,2026-11-29,99040
+Kaveri Steel Works,Anitha Rao,accounts.kaveri@example.com,INV-103,2026-10-01,2026-11-30,78110
+Patel Packaging,Hitesh Patel,hitesh.patelpack@example.com,INV-104,2026-10-10,2026-12-09,130280
+Patel Packaging,Hitesh Patel,hitesh.patelpack@example.com,INV-105,2026-09-27,2026-11-26,31710
+Deccan Agro Exports,Suresh Naidu,finance.deccanagro@example.com,INV-106,2026-10-07,2026-11-21,78730
+Deccan Agro Exports,Suresh Naidu,finance.deccanagro@example.com,INV-107,2026-10-29,2026-11-28,38470
+Mehta Logistics,Priya Mehta,ap.mehtalogistics@example.com,INV-108,2026-10-02,2026-11-01,97630
+Shree Balaji Polymers,Manoj Agarwal,accounts.balajipoly@example.com,INV-109,2026-10-01,2026-11-30,449460
+Shree Balaji Polymers,Manoj Agarwal,accounts.balajipoly@example.com,INV-110,2026-10-28,2026-11-27,126100
+Shree Balaji Polymers,Manoj Agarwal,accounts.balajipoly@example.com,INV-111,2026-10-01,2026-11-30,379770
+Coastal Cold Chain,Joseph Fernandes,finance.coastalcc@example.com,INV-112,2026-09-29,2026-10-29,90960
+Coastal Cold Chain,Joseph Fernandes,finance.coastalcc@example.com,INV-113,2026-11-02,2026-12-02,400050
+Sai Krishna Textiles,Lakshmi Reddy,ap.saikrishnatex@example.com,INV-114,2026-09-29,2026-11-13,505760
+Sai Krishna Textiles,Lakshmi Reddy,ap.saikrishnatex@example.com,INV-115,2026-10-09,2026-12-08,197600
+Vardhman Auto Components,Gurpreet Singh,payables.vardhmanauto@example.com,INV-116,2026-09-28,2026-10-28,509820
+Vardhman Auto Components,Gurpreet Singh,payables.vardhmanauto@example.com,INV-117,2026-10-14,2026-11-28,492020
+Vardhman Auto Components,Gurpreet Singh,payables.vardhmanauto@example.com,INV-118,2026-10-21,2026-12-05,209070
+Ganga Fertilisers,Alok Mishra,accounts.gangafert@example.com,INV-119,2026-10-17,2026-12-01,41500
+Ganga Fertilisers,Alok Mishra,accounts.gangafert@example.com,INV-120,2026-10-09,2026-12-08,379700
+Nilgiri Tea Estates,Arun Menon,finance.nilgiritea@example.com,INV-121,2026-10-25,2026-11-24,370900
+Nilgiri Tea Estates,Arun Menon,finance.nilgiritea@example.com,INV-122,2026-10-14,2026-11-28,147100
+Indus Pharma Distributors,Farah Khan,ap.induspharma@example.com,INV-123,2026-10-12,2026-11-11,54010
+Indus Pharma Distributors,Farah Khan,ap.induspharma@example.com,INV-124,2026-11-02,2026-12-02,61530
+Indus Pharma Distributors,Farah Khan,ap.induspharma@example.com,INV-125,2026-10-07,2026-11-21,97880
+Konkan Seafoods,Vinayak Sawant,accounts.konkansea@example.com,INV-126,2026-10-27,2026-11-26,595500
+Konkan Seafoods,Vinayak Sawant,accounts.konkansea@example.com,INV-127,2026-10-08,2026-12-07,474070
+Rajdhani Electricals,Sanjay Gupta,rajdhani.elec@example.com,INV-128,2026-10-14,2026-11-13,51140
+Rajdhani Electricals,Sanjay Gupta,rajdhani.elec@example.com,INV-129,2026-11-02,2026-12-02,38680
+Mysore Spices Co,Kavya Shetty,finance.mysorespices@example.com,INV-130,2026-10-02,2026-11-16,103260
+Mysore Spices Co,Kavya Shetty,finance.mysorespices@example.com,INV-131,2026-11-07,2026-12-07,279770
+Trident Hardware Mart,Imran Shaikh,trident.hardware@example.com,INV-132,2026-10-08,2026-12-07,584590
+Trident Hardware Mart,Imran Shaikh,trident.hardware@example.com,INV-133,2026-10-02,2026-12-01,35950
+Trident Hardware Mart,Imran Shaikh,trident.hardware@example.com,INV-134,2026-10-11,2026-11-25,131660
+Bharat Glass Industries,Deepak Joshi,ap.bharatglass@example.com,INV-135,2026-09-22,2026-10-22,420180
+Bharat Glass Industries,Deepak Joshi,ap.bharatglass@example.com,INV-136,2026-10-25,2026-11-24,63890
+Eastern Jute Mills,Subhashis Das,accounts.easternjute@example.com,INV-137,2026-10-23,2026-12-07,235980
+Eastern Jute Mills,Subhashis Das,accounts.easternjute@example.com,INV-138,2026-10-18,2026-12-02,106300
+Annapurna Foods,Meena Iyer,payables.annapurna@example.com,INV-139,2026-11-10,2026-12-10,415450
+Annapurna Foods,Meena Iyer,payables.annapurna@example.com,INV-140,2026-09-23,2026-10-23,293330
+Annapurna Foods,Meena Iyer,payables.annapurna@example.com,INV-141,2026-10-14,2026-11-28,563460
+Highway Freight Carriers,Ramesh Yadav,billing.highwayfreight@example.com,INV-142,2026-09-30,2026-10-30,266250
+Highway Freight Carriers,Ramesh Yadav,billing.highwayfreight@example.com,INV-143,2026-11-02,2026-12-02,86610

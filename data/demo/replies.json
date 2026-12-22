@@ -1,0 +1,926 @@
+[
+ {
+  "number": 101,
+  "customer": "Falcon Engineering Works",
+  "invoice": "INV-211",
+  "text": "Payment for INV-211 will be released by 26 December.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-211"
+     ],
+     "kind": "promise",
+     "summary": "Will pay by 26 December",
+     "quote": "will be released by 26 December",
+     "promised": [
+      {
+       "due_on": "2026-12-26",
+       "due_words": "by 26 December",
+       "amount": null
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 102,
+  "customer": "Chandra Cement Depot",
+  "invoice": "INV-205",
+  "text": "We'll clear this by 20 December.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-205"
+     ],
+     "kind": "promise",
+     "summary": "Will pay by 20 December",
+     "quote": "We'll clear this by 20 December",
+     "promised": [
+      {
+       "due_on": "2026-12-20",
+       "due_words": "by 20 December",
+       "amount": null
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 103,
+  "customer": "Anand Textiles",
+  "invoice": "INV-201",
+  "text": "Paid by RTGS today, UTR RTGSA52026121644021. Kindly confirm.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-201"
+     ],
+     "kind": "paid",
+     "summary": "Paid by RTGS and gave the reference",
+     "quote": "Paid by RTGS today, UTR RTGSA52026121644021",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": "RTGSA52026121644021",
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 104,
+  "customer": "Jaipur Marble House",
+  "invoice": "INV-220",
+  "text": "12 slabs out of 90 arrived cracked. We need a credit note before we pay.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-220"
+     ],
+     "kind": "dispute",
+     "summary": "Says 12 of 90 slabs arrived cracked and wants a credit note",
+     "quote": "12 slabs out of 90 arrived cracked",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 105,
+  "customer": "Narmada Pipes",
+  "invoice": "INV-228",
+  "text": "Rs 1,50,000 on 28 December and the balance on 12 January.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-228"
+     ],
+     "kind": "promise",
+     "summary": "Will pay ₹1,50,000 on 28 December and the rest on 12 January",
+     "quote": "Rs 1,50,000 on 28 December and the balance on 12 January",
+     "promised": [
+      {
+       "due_on": "2026-12-28",
+       "due_words": "on 28 December",
+       "amount": 150000
+      },
+      {
+       "due_on": "2027-01-12",
+       "due_words": "on 12 January",
+       "amount": null
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 106,
+  "customer": "Satpura Solar",
+  "invoice": "INV-237",
+  "text": "Our bank limit is under renewal, please give us some time.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-237"
+     ],
+     "kind": "other",
+     "summary": "Asks for more time while their bank limit is renewed",
+     "quote": "please give us some time",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": "wants_more_time",
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 107,
+  "customer": "Lotus Ceramics",
+  "invoice": "INV-225",
+  "text": "The GST number on this invoice is wrong. Please reissue it.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-225"
+     ],
+     "kind": "dispute",
+     "summary": "Says the GST number is wrong and wants a new invoice",
+     "quote": "The GST number on this invoice is wrong",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 108,
+  "customer": "Punjab Tractor Spares",
+  "invoice": "INV-234",
+  "text": "Cheque 004619 was deposited on Monday.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-234"
+     ],
+     "kind": "paid",
+     "summary": "Says cheque 004619 was deposited on Monday",
+     "quote": "Cheque 004619 was deposited on Monday",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": "004619",
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 109,
+  "customer": "Anand Textiles",
+  "invoice": "INV-202",
+  "text": "Will pay on 30 December.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-202"
+     ],
+     "kind": "promise",
+     "summary": "Will pay on 30 December",
+     "quote": "Will pay on 30 December",
+     "promised": [
+      {
+       "due_on": "2026-12-30",
+       "due_words": "on 30 December",
+       "amount": null
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 110,
+  "customer": "Bluewater Marine Supplies",
+  "invoice": "INV-203",
+  "text": "Payment kar diya hai, UTR N3512026121790.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-203"
+     ],
+     "kind": "paid",
+     "summary": "Paid, and gave the bank reference",
+     "quote": "Payment kar diya hai",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": "N3512026121790",
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 111,
+  "customer": "Chandra Cement Depot",
+  "invoice": "INV-206",
+  "text": "By 5 January for sure.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-206"
+     ],
+     "kind": "promise",
+     "summary": "Will pay by 5 January",
+     "quote": "By 5 January for sure",
+     "promised": [
+      {
+       "due_on": "2027-01-05",
+       "due_words": "By 5 January",
+       "amount": null
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 112,
+  "customer": "Dhanlaxmi Stores",
+  "invoice": "INV-208",
+  "text": "Ok"
+ },
+ {
+  "number": 113,
+  "customer": "Dhanlaxmi Stores",
+  "invoice": "INV-209",
+  "text": "Hisaab check karke batata hoon.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-209"
+     ],
+     "kind": "other",
+     "summary": "Will check their accounts and come back to us",
+     "quote": "Hisaab check karke batata hoon",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": "acknowledged",
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 114,
+  "customer": "Everest Cold Storage",
+  "invoice": "INV-210",
+  "text": "Transferred in full today, ref IMPS35411872.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-210"
+     ],
+     "kind": "paid",
+     "summary": "Paid in full and gave the reference",
+     "quote": "Transferred in full today, ref IMPS35411872",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": "IMPS35411872",
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 115,
+  "customer": "Falcon Engineering Works",
+  "invoice": "INV-212",
+  "text": "We returned 3 of the 15 gearboxes on 2 December. Please adjust.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-212"
+     ],
+     "kind": "dispute",
+     "summary": "Returned 3 of 15 gearboxes and wants the amount adjusted",
+     "quote": "We returned 3 of the 15 gearboxes",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 116,
+  "customer": "Gokul Dairy Products",
+  "invoice": "INV-214",
+  "text": "Kal subah transfer ho jayega.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-214"
+     ],
+     "kind": "promise",
+     "summary": "Will pay tomorrow morning",
+     "quote": "Kal subah transfer ho jayega",
+     "promised": [
+      {
+       "due_on": "2026-12-23",
+       "due_words": "Kal subah",
+       "amount": null
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 117,
+  "customer": "Himgiri Timber Mart",
+  "invoice": "INV-217",
+  "text": "Payment will be made on 29 December.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-217"
+     ],
+     "kind": "promise",
+     "summary": "Will pay on 29 December",
+     "quote": "Payment will be made on 29 December",
+     "promised": [
+      {
+       "due_on": "2026-12-29",
+       "due_words": "on 29 December",
+       "amount": null
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 118,
+  "customer": "Ideal Electricals",
+  "invoice": "INV-218",
+  "text": "Already paid"
+ },
+ {
+  "number": 119,
+  "customer": "Jaipur Marble House",
+  "invoice": "INV-221",
+  "text": "We never ordered this lot. The PO was cancelled in October.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-221"
+     ],
+     "kind": "dispute",
+     "summary": "Says the order was cancelled in October",
+     "quote": "We never ordered this lot",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 120,
+  "customer": "Kanpur Leather Works",
+  "invoice": "INV-222",
+  "text": "Will release this by Friday.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-222"
+     ],
+     "kind": "promise",
+     "summary": "Will pay by Friday",
+     "quote": "Will release this by Friday",
+     "promised": [
+      {
+       "due_on": "2026-12-25",
+       "due_words": "by Friday",
+       "amount": null
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 121,
+  "customer": "Kanpur Leather Works",
+  "invoice": "INV-223",
+  "text": "Please send the e-way bill copy.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-223"
+     ],
+     "kind": "other",
+     "summary": "Wants a copy of the e-way bill",
+     "quote": "Please send the e-way bill copy",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": "wants_document",
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 122,
+  "customer": "Lotus Ceramics",
+  "invoice": "INV-224",
+  "text": "Paid Rs 60,000 today, rest on 8 January.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-224"
+     ],
+     "kind": "paid",
+     "summary": "Paid ₹60,000",
+     "quote": "Paid Rs 60,000 today",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": 60000,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    },
+    {
+     "invoices": [
+      "INV-224"
+     ],
+     "kind": "promise",
+     "summary": "Will pay the rest on 8 January",
+     "quote": "rest on 8 January",
+     "promised": [
+      {
+       "due_on": "2027-01-08",
+       "due_words": "on 8 January",
+       "amount": null
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 123,
+  "customer": "Malabar Cashews",
+  "invoice": "INV-226",
+  "text": "31 December pakka.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-226"
+     ],
+     "kind": "promise",
+     "summary": "Will pay on 31 December",
+     "quote": "31 December pakka",
+     "promised": [
+      {
+       "due_on": "2026-12-31",
+       "due_words": "31 December",
+       "amount": null
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 124,
+  "customer": "Malabar Cashews",
+  "invoice": "INV-227",
+  "text": "Deducted 10% TDS and paid the balance on 21st.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-227"
+     ],
+     "kind": "paid",
+     "summary": "Paid after deducting 10% TDS",
+     "quote": "Deducted 10% TDS and paid the balance on 21st",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 125,
+  "customer": "Narmada Pipes",
+  "invoice": "INV-229",
+  "text": "Noted, thanks"
+ },
+ {
+  "number": 126,
+  "customer": "Narmada Pipes",
+  "invoice": "INV-230",
+  "text": "Payment is planned for 10 January.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-230"
+     ],
+     "kind": "promise",
+     "summary": "Will pay on 10 January",
+     "quote": "Payment is planned for 10 January",
+     "promised": [
+      {
+       "due_on": "2027-01-10",
+       "due_words": "10 January",
+       "amount": null
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 127,
+  "customer": "Orchid Paper Mills",
+  "invoice": "INV-231",
+  "text": "Rate charged is Rs 62 a kg, we agreed Rs 58.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-231"
+     ],
+     "kind": "dispute",
+     "summary": "Says the agreed rate was ₹58 a kg, not ₹62",
+     "quote": "Rate charged is Rs 62 a kg, we agreed Rs 58",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 128,
+  "customer": "Orchid Paper Mills",
+  "invoice": "INV-232",
+  "text": "Paid, please check with your bank. UTR ICICR52026122209914",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-232"
+     ],
+     "kind": "paid",
+     "summary": "Paid, and gave the bank reference",
+     "quote": "Paid, please check with your bank",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": "ICICR52026122209914",
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 129,
+  "customer": "Punjab Tractor Spares",
+  "invoice": "INV-233",
+  "text": "Will pay once the harvest season payments come in.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-233"
+     ],
+     "kind": "other",
+     "summary": "Will pay after the harvest season, with no date",
+     "quote": "Will pay once the harvest season payments come in",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": "will_pay_no_date",
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 130,
+  "customer": "Royal Furnishings",
+  "invoice": "INV-236",
+  "text": "Rs 86,250 on 2 January and Rs 1,00,000 on 20 January.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-236"
+     ],
+     "kind": "promise",
+     "summary": "Will pay ₹86,250 on 2 January and ₹1,00,000 on 20 January",
+     "quote": "Rs 86,250 on 2 January and Rs 1,00,000 on 20 January",
+     "promised": [
+      {
+       "due_on": "2027-01-02",
+       "due_words": "on 2 January",
+       "amount": 86250
+      },
+      {
+       "due_on": "2027-01-20",
+       "due_words": "on 20 January",
+       "amount": 100000
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 131,
+  "customer": "Satpura Solar",
+  "invoice": "INV-238",
+  "text": "Mr. Iyer in accounts looks after this now.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-238"
+     ],
+     "kind": "other",
+     "summary": "Says Mr. Iyer handles payments now",
+     "quote": "Mr. Iyer in accounts looks after this now",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": "new_contact",
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 132,
+  "customer": "Tirupur Knits",
+  "invoice": "INV-239",
+  "text": "Paid"
+ },
+ {
+  "number": 133,
+  "customer": "Tirupur Knits",
+  "invoice": "INV-240",
+  "text": "Will pay in the first week of January.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-240"
+     ],
+     "kind": "promise",
+     "summary": "Will pay in the first week of January",
+     "quote": "Will pay in the first week of January",
+     "promised": [
+      {
+       "due_on": "2027-01-07",
+       "due_words": "in the first week of January",
+       "amount": null
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 134,
+  "customer": "Utkal Minerals",
+  "invoice": "INV-242",
+  "text": "10 tonnes were short on this load.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-242"
+     ],
+     "kind": "dispute",
+     "summary": "Says 10 tonnes were short",
+     "quote": "10 tonnes were short on this load",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 135,
+  "customer": "Gokul Dairy Products",
+  "invoice": "INV-244",
+  "text": "Payment done through UPI, ref UPI635880412.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-244"
+     ],
+     "kind": "paid",
+     "summary": "Paid by UPI and gave the reference",
+     "quote": "Payment done through UPI",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": "UPI635880412",
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 136,
+  "customer": "Satpura Solar",
+  "invoice": "INV-245",
+  "text": "Could you share the invoice copy?",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-245"
+     ],
+     "kind": "other",
+     "summary": "Wants a copy of the invoice",
+     "quote": "Could you share the invoice copy?",
+     "promised": [],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": "wants_document",
+     "new_contact": null
+    }
+   ]
+  }
+ },
+ {
+  "number": 137,
+  "customer": "Utkal Minerals",
+  "invoice": "INV-243",
+  "text": "Will pay on 4 January.",
+  "reading": {
+   "statements": [
+    {
+     "invoices": [
+      "INV-243"
+     ],
+     "kind": "promise",
+     "summary": "Will pay on 4 January",
+     "quote": "Will pay on 4 January",
+     "promised": [
+      {
+       "due_on": "2027-01-04",
+       "due_words": "on 4 January",
+       "amount": null
+      }
+     ],
+     "depends_on": null,
+     "paid_amount": null,
+     "payment_reference": null,
+     "topic": null,
+     "new_contact": null
+    }
+   ]
+  }
+ }
+]

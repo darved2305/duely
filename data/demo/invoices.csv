@@ -1,0 +1,46 @@
+customer,contact_name,contact_email,invoice_no,invoice_date,due_date,amount_inr
+Anand Textiles,Vivek Anand,accounts.anand@example.com,INV-201,2026-09-28,2026-10-28,218400
+Anand Textiles,Vivek Anand,accounts.anand@example.com,INV-202,2026-10-27,2026-11-26,86500
+Bluewater Marine Supplies,Rohan Dsouza,accounts.bluewater@example.com,INV-203,2026-10-19,2026-11-18,142750
+Bluewater Marine Supplies,Rohan Dsouza,accounts.bluewater@example.com,INV-204,2026-11-02,2026-12-02,64900
+Chandra Cement Depot,Mahesh Chandra,accounts.chandra@example.com,INV-205,2026-09-20,2026-10-20,327600
+Chandra Cement Depot,Mahesh Chandra,accounts.chandra@example.com,INV-206,2026-10-26,2026-11-25,118200
+Chandra Cement Depot,Mahesh Chandra,accounts.chandra@example.com,INV-207,2026-11-05,2026-12-05,45300
+Dhanlaxmi Stores,Nilesh Shah,accounts.dhanlaxmi@example.com,INV-208,2026-10-31,2026-11-30,38450
+Dhanlaxmi Stores,Nilesh Shah,accounts.dhanlaxmi@example.com,INV-209,2026-11-08,2026-12-08,52700
+Everest Cold Storage,Tenzin Lama,accounts.everest@example.com,INV-210,2026-10-23,2026-11-22,196300
+Falcon Engineering Works,Arvind Kulkarni,accounts.falcon@example.com,INV-211,2026-10-01,2026-10-31,412900
+Falcon Engineering Works,Arvind Kulkarni,accounts.falcon@example.com,INV-212,2026-10-21,2026-11-20,157250
+Falcon Engineering Works,Arvind Kulkarni,accounts.falcon@example.com,INV-213,2026-11-04,2026-12-04,73800
+Gokul Dairy Products,Sunita Pawar,accounts.gokul@example.com,INV-214,2026-10-28,2026-11-27,88600
+Gokul Dairy Products,Sunita Pawar,accounts.gokul@example.com,INV-215,2026-11-06,2026-12-06,29950
+Himgiri Timber Mart,Karan Thakur,accounts.himgiri@example.com,INV-216,2026-09-25,2026-10-25,264100
+Himgiri Timber Mart,Karan Thakur,accounts.himgiri@example.com,INV-217,2026-10-29,2026-11-28,91700
+Ideal Electricals,Faisal Ansari,accounts.ideal@example.com,INV-218,2026-11-01,2026-12-01,56200
+Ideal Electricals,Faisal Ansari,accounts.ideal@example.com,INV-219,2026-10-25,2026-11-24,134800
+Jaipur Marble House,Pooja Rathore,accounts.jaipur@example.com,INV-220,2026-09-22,2026-10-22,378500
+Jaipur Marble House,Pooja Rathore,accounts.jaipur@example.com,INV-221,2026-10-20,2026-11-19,102400
+Kanpur Leather Works,Asif Siddiqui,accounts.kanpur@example.com,INV-222,2026-10-24,2026-11-23,167900
+Kanpur Leather Works,Asif Siddiqui,accounts.kanpur@example.com,INV-223,2026-11-07,2026-12-07,48650
+Lotus Ceramics,Bhavna Desai,accounts.lotus@example.com,INV-224,2026-10-22,2026-11-21,121300
+Lotus Ceramics,Bhavna Desai,accounts.lotus@example.com,INV-225,2026-09-30,2026-10-30,239800
+Malabar Cashews,Thomas Kurian,accounts.malabar@example.com,INV-226,2026-11-03,2026-12-03,83250
+Malabar Cashews,Thomas Kurian,accounts.malabar@example.com,INV-227,2026-10-18,2026-11-17,175600
+Narmada Pipes,Dinesh Solanki,accounts.narmada@example.com,INV-228,2026-09-27,2026-10-27,291400
+Narmada Pipes,Dinesh Solanki,accounts.narmada@example.com,INV-229,2026-11-09,2026-12-09,66350
+Narmada Pipes,Dinesh Solanki,accounts.narmada@example.com,INV-230,2026-10-31,2026-11-30,149500
+Orchid Paper Mills,Ritu Bansal,accounts.orchid@example.com,INV-231,2026-10-17,2026-11-16,205700
+Orchid Paper Mills,Ritu Bansal,accounts.orchid@example.com,INV-232,2026-11-01,2026-12-01,58900
+Punjab Tractor Spares,Harjit Gill,accounts.punjab@example.com,INV-233,2026-10-30,2026-11-29,97400
+Punjab Tractor Spares,Harjit Gill,accounts.punjab@example.com,INV-234,2026-09-24,2026-10-24,312600
+Royal Furnishings,Sameer Qureshi,accounts.royal@example.com,INV-235,2026-11-05,2026-12-05,44800
+Royal Furnishings,Sameer Qureshi,accounts.royal@example.com,INV-236,2026-10-16,2026-11-15,186250
+Satpura Solar,Neha Verma,accounts.satpura@example.com,INV-237,2026-09-29,2026-10-29,456300
+Satpura Solar,Neha Verma,accounts.satpura@example.com,INV-238,2026-10-27,2026-11-26,128700
+Tirupur Knits,Selvam Murugan,accounts.tirupur@example.com,INV-239,2026-11-02,2026-12-02,72600
+Tirupur Knits,Selvam Murugan,accounts.tirupur@example.com,INV-240,2026-10-24,2026-11-23,159400
+Utkal Minerals,Pradeep Mohanty,accounts.utkal@example.com,INV-241,2026-09-26,2026-10-26,283900
+Utkal Minerals,Pradeep Mohanty,accounts.utkal@example.com,INV-242,2026-10-29,2026-11-28,94150
+Utkal Minerals,Pradeep Mohanty,accounts.utkal@example.com,INV-243,2026-11-09,2026-12-09,36700
+Gokul Dairy Products,Sunita Pawar,accounts.gokul@example.com,INV-244,2026-10-30,2026-11-29,111850
+Satpura Solar,Neha Verma,accounts.satpura@example.com,INV-245,2026-11-08,2026-12-08,69500

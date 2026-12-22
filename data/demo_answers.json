@@ -1,0 +1,466 @@
+{
+ "3": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-103"
+    ],
+    "kind": "dispute",
+    "summary": "Says 2 of 10 coils were damaged and wants a credit note",
+    "quote": "2 of the 10 coils delivered were damaged",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "4": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-103"
+    ],
+    "kind": "paid",
+    "summary": "Says it is already paid, with no details",
+    "quote": "Already paid, please check your account",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "6": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-105"
+    ],
+    "kind": "other",
+    "summary": "Cannot find the invoice and wants a copy",
+    "quote": "Can you resend the invoice copy?",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": "wants_document",
+    "new_contact": null
+   }
+  ]
+ },
+ "7": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-106"
+    ],
+    "kind": "dispute",
+    "summary": "Says the rate should be ₹48 a kg, not ₹52",
+    "quote": "The rate on INV-106 does not match our PO",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "8": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-107"
+    ],
+    "kind": "promise",
+    "summary": "Will pay ₹20,000 this Friday and the rest by mid-January",
+    "quote": "We'll pay Rs 20,000 this Friday and the rest by mid-January",
+    "promised": [
+     {
+      "due_on": "2026-12-25",
+      "due_words": "this Friday",
+      "amount": 20000
+     },
+     {
+      "due_on": "2027-01-15",
+      "due_words": "by mid-January",
+      "amount": null
+     }
+    ],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "9": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-108"
+    ],
+    "kind": "other",
+    "summary": "Passed the reminder to their finance team",
+    "quote": "Forwarding to our finance team",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": "acknowledged",
+    "new_contact": null
+   }
+  ]
+ },
+ "14": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-114"
+    ],
+    "kind": "promise",
+    "summary": "Will pay by tomorrow",
+    "quote": "Payment kal tak ho jayega",
+    "promised": [
+     {
+      "due_on": "2026-12-24",
+      "due_words": "kal tak",
+      "amount": null
+     }
+    ],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "15": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-115"
+    ],
+    "kind": "other",
+    "summary": "Wants emails sent to a new accounts address",
+    "quote": "Please send this to our new AP email",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": "new_contact",
+    "new_contact": "payables@saikrishnatex.example.com"
+   }
+  ]
+ },
+ "16": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-116"
+    ],
+    "kind": "dispute",
+    "summary": "Never received this delivery and wants the signed challan",
+    "quote": "We never received the GRN for this delivery",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "17": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-117"
+    ],
+    "kind": "promise",
+    "summary": "Will pay in full on 31 December",
+    "quote": "Will be paid on 31st",
+    "promised": [
+     {
+      "due_on": "2026-12-31",
+      "due_words": "on 31st",
+      "amount": null
+     }
+    ],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "22": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-122"
+    ],
+    "kind": "other",
+    "summary": "Does not know us and wants no more emails",
+    "quote": "Please stop emailing this address",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": "stop_emailing",
+    "new_contact": null
+   }
+  ]
+ },
+ "23": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-123"
+    ],
+    "kind": "dispute",
+    "summary": "Received 460 of the 500 units ordered",
+    "quote": "We ordered 500 units and received 460",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "25": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-125"
+    ],
+    "kind": "other",
+    "summary": "Asks for 15 more days because cash is tight",
+    "quote": "Can we get 15 more days on this one?",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": "wants_more_time",
+    "new_contact": null
+   }
+  ]
+ },
+ "26": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-126"
+    ],
+    "kind": "promise",
+    "summary": "Expects to pay in January, once their Dubai buyer pays them",
+    "quote": "We will pay once our buyer in Dubai pays us. Expecting that in January.",
+    "promised": [
+     {
+      "due_on": "2027-01-31",
+      "due_words": "in January",
+      "amount": null
+     }
+    ],
+    "depends_on": "Their buyer in Dubai paying them",
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "28": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-128"
+    ],
+    "kind": "paid",
+    "summary": "Paid, and gave the bank reference",
+    "quote": "Paid. UTR ICICR52026120998812",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": "ICICR52026120998812",
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "29": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-129"
+    ],
+    "kind": "other",
+    "summary": "Says Mr. Verma handles payments now",
+    "quote": "Please talk to Mr. Verma for this, he handles payments now",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": "new_contact",
+    "new_contact": "Mr. Verma, 98xxxxxx21"
+   }
+  ]
+ },
+ "30": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-130"
+    ],
+    "kind": "paid",
+    "summary": "Says it was settled against their October advance",
+    "quote": "This invoice was already settled against the advance we paid in October",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "32": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-132",
+     "INV-133",
+     "INV-134"
+    ],
+    "kind": "paid",
+    "summary": "Released ₹1,67,610",
+    "quote": "we have released Rs 1,67,610 today",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": 167610,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   },
+   {
+    "invoices": [
+     "INV-132"
+    ],
+    "kind": "promise",
+    "summary": "Will pay the rest by the end of January",
+    "quote": "Remaining by end of January",
+    "promised": [
+     {
+      "due_on": "2027-01-31",
+      "due_words": "by end of January",
+      "amount": null
+     }
+    ],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "33": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-135"
+    ],
+    "kind": "dispute",
+    "summary": "Wants a pending ₹35,000 credit note adjusted first",
+    "quote": "There is a pending credit note of Rs 35,000 from your side",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "34": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-136"
+    ],
+    "kind": "other",
+    "summary": "Will check and come back to us",
+    "quote": "We will check and revert",
+    "promised": [],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": "acknowledged",
+    "new_contact": null
+   }
+  ]
+ },
+ "38": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-140"
+    ],
+    "kind": "promise",
+    "summary": "Will pay this week",
+    "quote": "Paying this week",
+    "promised": [
+     {
+      "due_on": "2026-12-27",
+      "due_words": "this week",
+      "amount": null
+     }
+    ],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ },
+ "41": {
+  "statements": [
+   {
+    "invoices": [
+     "INV-143"
+    ],
+    "kind": "promise",
+    "summary": "Will pay ₹50,000 on 28 December and the rest on 10 January",
+    "quote": "We will pay Rs 50,000 on 28th December and close the balance on 10th January",
+    "promised": [
+     {
+      "due_on": "2026-12-28",
+      "due_words": "on 28th December",
+      "amount": 50000
+     },
+     {
+      "due_on": "2027-01-10",
+      "due_words": "on 10th January",
+      "amount": null
+     }
+    ],
+    "depends_on": null,
+    "paid_amount": null,
+    "payment_reference": null,
+    "topic": null,
+    "new_contact": null
+   }
+  ]
+ }
+}

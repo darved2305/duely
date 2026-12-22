@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="An agent that chases overdue invoices by email and hands decisions to a person." />
+    <meta name="theme-color" content="#f4f4f4" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <title>Duely</title>
+    <script>
+      // Set the theme before first paint so the page never flashes.
+      try {
+        const saved = localStorage.getItem('duely-theme') || 'light'
+        const dark = saved === 'dark' || (saved === 'system' && matchMedia('(prefers-color-scheme: dark)').matches)
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

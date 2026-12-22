@@ -1,0 +1,268 @@
+[
+ {
+  "key": "0f10297a495efd0db7088dda8c68795252d9eb89537a52ceea9c73152b177b4a",
+  "model": "openai/gpt-oss-120b",
+  "reading": {
+   "statements": [
+    {
+     "kind": "promise",
+     "quote": "we will release the payment for INV-101 by 30th December",
+     "topic": null,
+     "summary": "Will pay INV-101 by 30 December",
+     "invoices": [
+      "INV-101"
+     ],
+     "promised": [
+      {
+       "amount": null,
+       "due_on": "2026-12-30",
+       "due_words": "by 30th December"
+      }
+     ],
+     "depends_on": null,
+     "new_contact": null,
+     "paid_amount": null,
+     "payment_reference": null
+    }
+   ]
+  }
+ },
+ {
+  "key": "2249cb2452927ee4af2d53a6fd0f2e12db2749f373665df2d9773bfcb9616001",
+  "model": "qwen/qwen3.8-27b",
+  "reading": {
+   "statements": [
+    {
+     "kind": "paid",
+     "quote": "Paid Rs 2,00,000 against INV-121 today",
+     "topic": null,
+     "summary": "Paid ₹2,00,000 on 22 December",
+     "invoices": [
+      "INV-121"
+     ],
+     "promised": [],
+     "depends_on": null,
+     "new_contact": null,
+     "paid_amount": 200000,
+     "payment_reference": null
+    },
+    {
+     "kind": "promise",
+     "quote": "Balance will follow by month end",
+     "topic": null,
+     "summary": "Will pay the balance by 31 December",
+     "invoices": [
+      "INV-121"
+     ],
+     "promised": [
+      {
+       "amount": null,
+       "due_on": "2026-12-31",
+       "due_words": "by month end"
+      }
+     ],
+     "depends_on": null,
+     "new_contact": null,
+     "paid_amount": null,
+     "payment_reference": null
+    }
+   ]
+  }
+ },
+ {
+  "key": "27fe60f221d141b6c560bc0f39a950dbadb17bc963956be8c3cdb7ff16ee76e5",
+  "model": "openai/gpt-oss-120b",
+  "reading": {
+   "statements": [
+    {
+     "kind": "paid",
+     "quote": "This was paid on 18 Nov itself. Attaching screenshot.",
+     "topic": null,
+     "summary": "Invoice was paid on 18 November",
+     "invoices": [
+      "INV-112"
+     ],
+     "promised": [],
+     "depends_on": null,
+     "new_contact": null,
+     "paid_amount": null,
+     "payment_reference": null
+    }
+   ]
+  }
+ },
+ {
+  "key": "3facd5863b1536a94f857efe3e87fbfbe84075d80eeccad5df34e6f34e73e8d1",
+  "model": "openai/gpt-oss-120b",
+  "reading": {
+   "statements": [
+    {
+     "kind": "paid",
+     "quote": "Payment processed. Should reflect in 2-3 working days.",
+     "topic": null,
+     "summary": "Payment processed, will reflect in 2-3 days",
+     "invoices": [
+      "INV-124"
+     ],
+     "promised": [],
+     "depends_on": null,
+     "new_contact": null,
+     "paid_amount": null,
+     "payment_reference": null
+    }
+   ]
+  }
+ },
+ {
+  "key": "8122b663946555bd052630fea2960534c8dd3dcdef6b3566f93ae204fcb6bd81",
+  "model": "openai/gpt-oss-120b",
+  "reading": {
+   "statements": [
+    {
+     "kind": "promise",
+     "quote": "Payment for INV-138 is scheduled for 24th December.",
+     "topic": null,
+     "summary": "Will pay INV-138 on 24 December",
+     "invoices": [
+      "INV-138"
+     ],
+     "promised": [
+      {
+       "amount": null,
+       "due_on": "2026-12-24",
+       "due_words": "24th December"
+      }
+     ],
+     "depends_on": null,
+     "new_contact": null,
+     "paid_amount": null,
+     "payment_reference": null
+    }
+   ]
+  }
+ },
+ {
+  "key": "8b0ba15a4d9f1f0854634df6a1b128cc9e2fbdc576bf43e7a5735b7e3a1d2104",
+  "model": "openai/gpt-oss-120b",
+  "reading": {
+   "statements": [
+    {
+     "kind": "dispute",
+     "quote": "Temperature logs show the reefer was above -18°C for 6 hours during transit. We are holding payment until this is resolved.",
+     "topic": null,
+     "summary": "Holding payment due to temperature issue during transit",
+     "invoices": [
+      "INV-113"
+     ],
+     "promised": [],
+     "depends_on": null,
+     "new_contact": null,
+     "paid_amount": null,
+     "payment_reference": null
+    }
+   ]
+  }
+ },
+ {
+  "key": "c95995ebc3ac4930bf69793d9d9f0889f8acb9abaccdc7b9729a2e2e93613b87",
+  "model": "openai/gpt-oss-120b",
+  "reading": {
+   "statements": [
+    {
+     "kind": "promise",
+     "quote": "Will clear this along with the other one.",
+     "topic": null,
+     "summary": "Will pay INV-102 together with INV-101 on 30 December",
+     "invoices": [
+      "INV-102"
+     ],
+     "promised": [
+      {
+       "amount": null,
+       "due_on": "2026-12-30",
+       "due_words": "along with the other one"
+      }
+     ],
+     "depends_on": null,
+     "new_contact": null,
+     "paid_amount": null,
+     "payment_reference": null
+    }
+   ]
+  }
+ },
+ {
+  "key": "d0c743165fd76bf2b155149aa54f4739010991ce38b4340a7612e9b684d1f7b2",
+  "model": "qwen/qwen3.8-27b",
+  "reading": {
+   "statements": [
+    {
+     "kind": "paid",
+     "quote": "We have deducted TDS of 2% and paid the balance Rs 40,670 on 15 Dec.",
+     "topic": null,
+     "summary": "Paid ₹40,670 on 15 December after deducting TDS",
+     "invoices": [
+      "INV-119"
+     ],
+     "promised": [],
+     "depends_on": null,
+     "new_contact": null,
+     "paid_amount": 40670,
+     "payment_reference": null
+    }
+   ]
+  }
+ },
+ {
+  "key": "e13b4fdf41ff9cd52ccf79366544e23c012e3f3688593e70049cb2c115b013d7",
+  "model": "openai/gpt-oss-120b",
+  "reading": {
+   "statements": [
+    {
+     "kind": "promise",
+     "quote": "Sir, all three invoices are approved. Payment will be done in next payment run on 5th Jan.",
+     "topic": null,
+     "summary": "Will pay all invoices on 5 January",
+     "invoices": [
+      "INV-109",
+      "INV-110",
+      "INV-111"
+     ],
+     "promised": [
+      {
+       "amount": null,
+       "due_on": "2027-01-05",
+       "due_words": "on 5th Jan"
+      }
+     ],
+     "depends_on": null,
+     "new_contact": null,
+     "paid_amount": null,
+     "payment_reference": null
+    }
+   ]
+  }
+ },
+ {
+  "key": "ea4235d0189f0fae0f7c2e7695e99e2326b0163aa50a9959391a5e5c6c355f04",
+  "model": "openai/gpt-oss-120b",
+  "reading": {
+   "statements": [
+    {
+     "kind": "paid",
+     "quote": "Payment done yesterday via NEFT. UTR: HDFCN52026122104471. Please check.",
+     "topic": null,
+     "summary": "Payment made via NEFT",
+     "invoices": [
+      "INV-104"
+     ],
+     "promised": [],
+     "depends_on": null,
+     "new_contact": null,
+     "paid_amount": null,
+     "payment_reference": "HDFCN52026122104471"
+    }
+   ]
+  }
+ }
+]

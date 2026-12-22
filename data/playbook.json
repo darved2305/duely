@@ -1,0 +1,25 @@
+{
+  "steps": [
+    {
+      "step": 1,
+      "name": "Reminder",
+      "day": 0,
+      "subject": "Payment reminder: {invoice_no}",
+      "body": "Dear {contact_name},\n\nThis is a friendly reminder that invoice {invoice_no} for Rs {amount_inr}, due on {due_date}, is still outstanding.\n\nCould you please share the expected payment date?\n\nRegards,\nAccounts Receivable"
+    },
+    {
+      "step": 2,
+      "name": "Follow-up",
+      "day": 3,
+      "subject": "Following up: {invoice_no}",
+      "body": "Dear {contact_name},\n\nFollowing up on invoice {invoice_no} for Rs {amount_inr}, which was due on {due_date}. We have not yet received payment or a response.\n\nPlease let us know when we can expect payment, or if there is any issue with the invoice.\n\nRegards,\nAccounts Receivable"
+    },
+    {
+      "step": 3,
+      "name": "Final notice",
+      "day": 7,
+      "subject": "Final notice: {invoice_no} overdue",
+      "body": "Dear {contact_name},\n\nInvoice {invoice_no} for Rs {amount_inr} remains unpaid since {due_date}. This is our final reminder before the matter is escalated internally.\n\nPlease arrange payment or reply with the status at the earliest.\n\nRegards,\nAccounts Receivable"
+    }
+  ]
+}

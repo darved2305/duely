@@ -1,0 +1,33 @@
+# Everything in containers. Needs a .env that points at real mail accounts.
+services:
+  postgres:
+    image: postgres:18-alpine
+    environment: { POSTGRES_USER: followup, POSTGRES_DB: followup, POSTGRES_HOST_AUTH_METHOD: trust }
+    volumes: [data:/var/lib/postgresql]
+    healthcheck: { test: pg_isready -U followup, interval: 2s, retries: 20 }
+
+  prepare:
+    build: .
+    command: sh -c "followup migrate && followup load"
+    env_file: .env
+    environment: &database { DATABASE_URL: postgresql+asyncpg://followup@postgres:5432/followup }
+    depends_on: { postgres: { condition: service_healthy } }
+
+  api:
+    build: .
+    command: followup api
+    env_file: .env
+    environment: *database
+    ports: ["127.0.0.1:8010:8010"]
+    depends_on: { prepare: { condition: service_completed_successfully } }
+
+  # docker compose up --scale worker=3
+  worker:
+    build: .
+    command: followup worker
+    env_file: .env
+    environment: *database
+    stop_grace_period: 20s
+    depends_on: { prepare: { condition: service_completed_successfully } }
+
+volumes: { data: {} }

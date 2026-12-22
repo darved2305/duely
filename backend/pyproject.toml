@@ -1,0 +1,66 @@
+[project]
+name = "followup"
+version = "1.0.0"
+description = "An agent that chases overdue invoices by email, reads the replies and hands decisions to a person."
+requires-python = ">=3.14"
+dependencies = [
+  "aiosmtplib>=5.1",
+  "alembic>=1.20",
+  "asyncpg>=0.32",
+  "fastapi>=0.168",
+  "groq>=1.0",
+  "pydantic-settings>=2.16",
+  "sqlalchemy[asyncio]>=2.1",
+  "structlog>=26.1",
+  "typer>=0.29",
+  "uvicorn[standard]>=0.58",
+]
+
+[dependency-groups]
+# A real mail server on this machine, for running everything without an email account.
+local-mail = ["aiosmtpd>=1.4.6", "pymap>=0.36"]
+dev = [
+  "hypothesis>=6.177",
+  "mypy>=2.5",
+  "pytest>=9",
+  "pytest-asyncio>=1.5",
+  "pyyaml>=6",
+  "ruff>=0.17",
+  "types-pyyaml",
+]
+
+[tool.uv]
+default-groups = ["dev", "local-mail"]
+
+[project.scripts]
+followup = "followup.cli:app"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/followup"]
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests"]
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "ASYNC", "PL", "C4", "PT"]
+ignore = ["PLR0911", "PLR0912", "PLR0913", "PLR0917", "PLR2004", "RUF001", "RUF002", "RUF003", "B008", "PLC0415"]
+
+[tool.mypy]
+strict = true
+packages = ["followup"]
+mypy_path = "src"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[[tool.mypy.overrides]]
+module = ["asyncpg", "pymap.*", "aiosmtpd.*"]
+ignore_missing_imports = true
