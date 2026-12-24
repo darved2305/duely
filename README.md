@@ -150,7 +150,7 @@ Fill it with two weeks of work from a second terminal:
 make demo
 ```
 
-The agent really sends and receives these emails through the local mail server. To save your Groq limit, the sample replies use prepared readings, most of them written by hand. `followup demo --live` has Groq read them instead, and anything you write yourself is always read live.
+The agent really sends and receives these emails through the local mail server. To save your Groq limit, the sample replies use prepared readings, most of them written by hand. `followup demo --live` has Groq read them instead, and anything you write yourself is always read live. `followup demo --today` ends at the real date and time, and keeps real time from there.
 
 **Be the customer.** Open an invoice the agent has emailed and use **Reply as**, or write from the terminal:
 

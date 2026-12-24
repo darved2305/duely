@@ -107,6 +107,7 @@ def reset(
 @app.command()
 def demo(
     live: Annotated[bool, typer.Option(help="Let Groq read every reply again, without the saved readings.")] = False,
+    today: Annotated[bool, typer.Option(help="End at the real date and time, and keep real time from there.")] = False,
 ) -> None:
     """Fill the app with two weeks of work. The agent has to be running."""
     from followup.db.engine import connect, sessions
@@ -127,7 +128,7 @@ def demo(
         try:
             if not live:
                 await load_readings(context, readings)
-            await tell(context, typer.echo, by_hand)
+            await tell(context, typer.echo, by_hand, today=today)
         except TimeoutError as slow:
             raise typer.BadParameter("Groq is too busy to finish now. Run it again later") from slow
         except CannotTell as reason:

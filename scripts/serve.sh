@@ -17,7 +17,7 @@ followup worker & worker=$!
 followup api & api=$!
 
 # Tells the two-week story the first time. On later starts it is already there, and this does nothing.
-(sleep 8; followup demo || true) &
+(sleep 8; followup demo --today || true) &
 
 # If any part stops, stop everything, and the host starts a fresh container.
 wait -n "$mail" "$worker" "$api" || true

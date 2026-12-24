@@ -16,7 +16,7 @@ import asyncio
 import imaplib
 import json
 from collections.abc import Callable
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import UTC, datetime, timedelta
 from typing import Any
 
@@ -34,7 +34,7 @@ from followup.db.tables import (
     InvoiceRow,
     ReplyRow,
 )
-from followup.domain.clock import IST, Clock
+from followup.domain.clock import IST, SECONDS_PER_DAY, Clock
 from followup.domain.invoice import DisputeResolved, Happening, PaymentNotReceived
 from followup.mail.imap import Inbox, InboxError
 from followup.mail.smtp import Sender
@@ -157,11 +157,28 @@ STORY = (
 )
 
 
+def _ending_today() -> tuple[Moment, ...]:
+    """The same work, finished by the morning of 24 December, so the clock can then keep real time.
+
+    The first group starts four days earlier, which leaves time for the playbook to run out on some of them.
+    """
+    sooner = {
+        _at(15, 9, 30): _at(11, 9, 30),
+        _at(24, 15, 10): _at(24, 9, 35),
+        _at(24, 17, 30): _at(24, 10, 0),
+        _at(24, 17, 50): _at(24, 10, 5),
+    }
+    told = [replace(moment, at=sooner.get(moment.at, moment.at)) for moment in STORY if moment.at < _at(25, 0, 0)]
+    # Nobody does anything here. The agent sends its follow-ups and notices who stayed silent.
+    quiet = [Moment(_at(day, 9, 35)) for day in (14, 21)]
+    return tuple(sorted([*told, *quiet], key=lambda moment: moment.at))
+
+
 class CannotTell(Exception):
     """The story needs a running agent and a fresh start."""
 
 
-async def tell(context: Context, say: Callable[[str], None], by_hand: dict[int, Saved]) -> None:
+async def tell(context: Context, say: Callable[[str], None], by_hand: dict[int, Saved], *, today: bool = False) -> None:
     await _one_worker(context)
     async with context.sessions() as session:
         if await session.scalar(select(EventRow.id).limit(1)):
@@ -171,7 +188,7 @@ async def tell(context: Context, say: Callable[[str], None], by_hand: dict[int, 
     scripts |= await _more_customers(context)
     sender = Sender(context.settings.customer_mail, connections=1)
     try:
-        for moment in STORY:
+        for moment in _ending_today() if today else STORY:
             await _move_clock(context, moment.at)
             if moment.start:
                 started = await people.start_chasing(context, None if "" in moment.start else list(moment.start))
@@ -195,6 +212,8 @@ async def tell(context: Context, say: Callable[[str], None], by_hand: dict[int, 
     await teach_by_hand(
         context, kind=READING, text="“Kal tak” in a reply means “by tomorrow”", customer_slug=None, alias=None
     )
+    if today:
+        await _keep_real_time(context)
 
 
 async def _more_customers(context: Context) -> dict[int, Script]:
@@ -226,6 +245,13 @@ async def _move_clock(context: Context, moment: datetime) -> None:
     async with context.sessions.begin() as session:
         speed = (await load_clock(session, lock=True)).seconds_per_day
         await save_clock(session, Clock(datetime.now(UTC), moment, speed, paused=True))
+
+
+async def _keep_real_time(context: Context) -> None:
+    async with context.sessions.begin() as session:
+        now = datetime.now(UTC)
+        told = (await load_clock(session, lock=True)).at(now)
+        await save_clock(session, Clock(now, max(now, told), SECONDS_PER_DAY, paused=False))
 
 
 async def _settled(context: Context) -> None:
